@@ -1,4 +1,4 @@
-# 📊 Northwind SQL Analytics — Business Intelligence Views
+#  Northwind SQL Analytics — Business Intelligence Views
 
 > Análise de dados comerciais do banco Northwind usando PostgreSQL, com foco em métricas de negócio reais: receita, crescimento, segmentação de clientes e ranking de produtos.
 
