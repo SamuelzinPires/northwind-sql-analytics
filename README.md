@@ -8,7 +8,7 @@
 
 ---
 
-## 🎯 Sobre o Projeto
+## Sobre o Projeto
 
 Este projeto transforma o clássico banco de dados **Northwind** — uma base de dados de e-commerce B2B com pedidos, produtos, clientes e fornecedores — em um conjunto de **7 views analíticas reutilizáveis** que respondem a perguntas reais de negócio.
 
@@ -20,7 +20,7 @@ Este projeto transforma o clássico banco de dados **Northwind** — uma base de
 
 ---
 
-## 🏗️ Arquitetura
+##  Arquitetura
 
 ```
 ┌──────────────────────────────────────────────────┐
@@ -51,7 +51,7 @@ Este projeto transforma o clássico banco de dados **Northwind** — uma base de
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 | Tecnologia | Versão | Uso |
 |---|---|---|
@@ -62,7 +62,7 @@ Este projeto transforma o clássico banco de dados **Northwind** — uma base de
 
 ---
 
-## 🚀 Como Rodar
+##  Como Rodar
 
 ### Pré-requisitos
 - [Docker](https://www.docker.com/) instalado
@@ -101,7 +101,7 @@ SELECT * FROM vw_top_10_produtos;
 
 ---
 
-## 📈 As 7 Views Analíticas
+## As 7 Views Analíticas
 
 Cada view responde a uma **pergunta de negócio** específica. A ordem segue uma narrativa: começamos pela receita geral, identificamos tendências, descobrimos o que vende mais, quem vende mais, segmentamos a base, focamos em um mercado específico e finalmente encontramos os VIPs.
 
@@ -343,7 +343,7 @@ WHERE tier_clientes <= 2;
 
 ---
 
-## 🗺️ Diagrama ER — Tabelas Utilizadas
+##  Diagrama ER — Tabelas Utilizadas
 
 ```
 ┌──────────────┐     ┌─────────────────┐     ┌──────────────┐
@@ -366,7 +366,7 @@ WHERE tier_clientes <= 2;
 
 ---
 
-## 📚 Conceitos SQL Demonstrados
+##  Conceitos SQL Demonstrados
 
 | Conceito | Onde aparece | Nível |
 |---|---|---|
@@ -385,7 +385,7 @@ WHERE tier_clientes <= 2;
 
 ---
 
-## 🧠 O Que Aprendi
+## O Que Aprendi
 
 1. **GROUP BY esmaga linhas, Window Functions preservam.** Quando preciso calcular uma métrica por grupo MAS manter os dados individuais na tela, uso `OVER (PARTITION BY ...)` em vez de `GROUP BY`.
 
@@ -401,7 +401,7 @@ WHERE tier_clientes <= 2;
 
 ---
 
-## 📂 Estrutura do Repositório
+##  Estrutura do Repositório
 
 ```
 projeto_northwind/
@@ -412,12 +412,6 @@ projeto_northwind/
 ├── screenshots/                # Prints dos resultados (opcional)
 └── README.md                   # Este arquivo
 ```
-
----
-
-## 👤 Autor
-
-**Samuel** 
 
 ---
 
