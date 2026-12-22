@@ -27,12 +27,12 @@ Este projeto transforma o clássico banco de dados **Northwind** — uma base de
 │                    Docker                         │
 │                                                   │
 │  ┌─────────────┐       ┌──────────────────────┐  │
-│  │ PostgreSQL   │◄─────│  northwind.sql        │  │
-│  │ Port: 5432   │       │  (dados populados)    │  │
+│  │ PostgreSQL   │◄─────│  base Northwind       │  │
+│  │ Port: 5432   │       │  (fora do repo)       │  │
 │  └──────┬──────┘       └──────────────────────┘  │
 │         │                                         │
 │  ┌──────▼──────┐                                  │
-│  │   PgAdmin    │  ← Interface visual             │
+│  │   PgAdmin    │  ← opcional, uso local          │
 │  │ Port: 8080   │                                  │
 │  └─────────────┘                                  │
 │         │                                         │
@@ -57,7 +57,7 @@ Este projeto transforma o clássico banco de dados **Northwind** — uma base de
 |---|---|---|
 | PostgreSQL | 15+ | Banco de dados relacional |
 | Docker / Docker Compose | latest | Containerização do ambiente |
-| PgAdmin 4 | latest | Interface visual para queries |
+| PgAdmin 4 | latest | Interface visual para queries (opcional, uso local; não faz parte do `docker-compose.yml`) |
 | SQL | — | CTEs, Window Functions, JOINs, HAVING, VIEWs |
 
 ---
@@ -72,20 +72,21 @@ Este projeto transforma o clássico banco de dados **Northwind** — uma base de
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/SEU_USUARIO/northwind-sql-analytics.git
+git clone https://github.com/SamuelzinPires/northwind-sql-analytics.git
 cd northwind-sql-analytics
 
 # 2. Suba o ambiente
 docker-compose up -d
 
-# 3. Acesse o PgAdmin
-# URL: http://localhost:8080
+# 3. Carregue a base Northwind no banco "northwind"
+# O script da base não está neste repositório: use o do projeto do
+# Data Engineering Roadmap (link no fim deste README).
 
-# 4. Conecte ao banco Northwind
-# Host: postgres | Port: 5432 | Database: northwind
+# 4. Conecte ao banco com o cliente de sua preferência (psql, PgAdmin local, etc.)
+# Host: localhost | Port: 5432 | Database: northwind
 
 # 5. Execute as views
-# Rode o arquivo sql/views.sql no PgAdmin ou via psql
+# Rode o arquivo sql/views.sql no cliente escolhido
 ```
 
 ### Verificar que tudo funciona
@@ -404,12 +405,10 @@ WHERE tier_clientes <= 2;
 ##  Estrutura do Repositório
 
 ```
-projeto_northwind/
-├── docker-compose.yml          # PostgreSQL + PgAdmin
+northwind-sql-analytics/
+├── docker-compose.yml          # PostgreSQL
 ├── sql/
-│   ├── northwind.sql           # Script de criação do banco
 │   └── views.sql               # As 7 views analíticas
-├── screenshots/                # Prints dos resultados (opcional)
 └── README.md                   # Este arquivo
 ```
 
